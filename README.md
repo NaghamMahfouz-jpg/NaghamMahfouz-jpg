@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi Nagham Mohamed 👋
 
 <!--
-**NaghamMahfouz-jpg/NaghamMahfouz-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###Accounting & Information Technology Graduate.
+I'm a recent graduate from Egypt-Japan University of Science and Technology (E-JUST).
+I have an academic background in Accounting and Information Technology, with an interest in both Finance and Frontend Development.
 
-Here are some ideas to get you started:
+### 💻 My Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- HTML
+- CSS
+- JavaScript
+- React
+
+### 📚 I’m Currently Learning
+
+- Frontend Development
+- Practical Web Development Projects
+
+### 🎯 I’m Interested in
+
+- Web Development
+- Accounting & Finance
+- Business Technology
+- ERP Systems
+
 -->
